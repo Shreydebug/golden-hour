@@ -11,6 +11,27 @@ photography spots.
 A premium web experience built with Next.js 15, React 19, TypeScript,
 Tailwind CSS v4, Framer Motion, shadcn/ui and Lucide icons.
 
+## Application screenshots
+
+### Photography planning dashboard
+
+![Golden Hour dashboard](docs/screenshots/dashboard.webp)
+
+Location-aware overview of photography windows and weather conditions.
+
+### Solar timings and daylight analytics
+
+| Solar timings | Daylight analytics |
+| --- | --- |
+| ![Solar timings](docs/screenshots/solar-timings.webp) | ![Daylight analytics](docs/screenshots/daylight-analytics.webp) |
+| Sunrise, sunset and golden-hour windows. | Visual summary of daylight patterns. |
+
+### Photography spot discovery
+
+![Photography spots](docs/screenshots/photography-spots.webp)
+
+Location-based suggestions to support photography planning.
+
 ## Features
 
 - **Exact golden hour timings** — sunrise, sunset, solar noon, blue hour and
