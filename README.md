@@ -1,11 +1,36 @@
 # Golden Hour
 
+## Project scope
+
+Independent undergraduate web development project combining astronomical calculations, weather information and interactive mapping to support photography planning. The quality score is a planning heuristic, not a validated prediction of photographic conditions. Weather and location-dependent outputs rely on external services and available permissions. The project is available for local evaluation; no live deployment is claimed.
+
 Find the perfect golden hour for wherever you are. Exact sunrise, sunset and
 blue hour timings — plus weather, countdowns, an interactive map and nearby
 photography spots.
 
 A premium web experience built with Next.js 15, React 19, TypeScript,
 Tailwind CSS v4, Framer Motion, shadcn/ui and Lucide icons.
+
+## Application screenshots
+
+### Photography planning dashboard
+
+![Golden Hour dashboard](docs/screenshots/dashboard.webp)
+
+Location-aware overview of photography windows and weather conditions.
+
+### Solar timings and daylight analytics
+
+| Solar timings | Daylight analytics |
+| --- | --- |
+| ![Solar timings](docs/screenshots/solar-timings.webp) | ![Daylight analytics](docs/screenshots/daylight-analytics.webp) |
+| Sunrise, sunset and golden-hour windows. | Visual summary of daylight patterns. |
+
+### Photography spot discovery
+
+![Photography spots](docs/screenshots/photography-spots.webp)
+
+Location-based suggestions to support photography planning.
 
 ## Features
 
