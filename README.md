@@ -1,5 +1,9 @@
 # Golden Hour
 
+## Project scope
+
+Independent undergraduate web development project combining astronomical calculations, weather information and interactive mapping to support photography planning. The quality score is a planning heuristic, not a validated prediction of photographic conditions. Weather and location-dependent outputs rely on external services and available permissions. The project is available for local evaluation; no live deployment is claimed.
+
 Find the perfect golden hour for wherever you are. Exact sunrise, sunset and
 blue hour timings — plus weather, countdowns, an interactive map and nearby
 photography spots.
